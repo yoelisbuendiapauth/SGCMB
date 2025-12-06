@@ -1,0 +1,97 @@
+/* Fondo general de la pantalla */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+     background-color: #c5dbf2;
+}
+
+/* Encabezado con imagen y texto alineado a la izquierda */
+header {
+     display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    background-color: #93c0f1;
+}
+
+
+header img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+header h1 {
+    color: #000;
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Contenedor general */
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    margin-top: 40px;
+    text-align: center;
+    background-color: #87cefa;   /* azul celeste */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Imagen superior dentro del contenedor */
+.imagen-superior {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Caja del login */
+.login-box {
+    background-color: #007bff; /* azul fuerte */
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* Inputs */
+.input-text {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Botón */
+.btn-login {
+    width: 95%;
+    padding: 10px;
+    background-color: #004a99;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #003a77;
+}
+
+/* Enlaces */
+.links {
+    margin-top: 15px;
+}
+
+.link {
+    display: block;
+    margin-top: 5px;
+    color: yellow;
+    text-decoration: underline;
+}
